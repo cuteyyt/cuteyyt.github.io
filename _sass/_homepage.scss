@@ -23,7 +23,11 @@
     gap: 1.5rem;
     min-width: 0;
     > p, > h2 { margin: 0; }
-    .news table { margin-bottom: 0; }
+    .table { margin-bottom: 0; }
+    .table th[scope="row"] {
+      width: 20%;
+      min-width: min(12rem, 34vw);
+    }
   }
 
   .profile {

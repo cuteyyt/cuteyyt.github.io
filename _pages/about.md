@@ -31,4 +31,11 @@ I work on 3D editing and reconstruction. I’m especially interested in how gene
 
 ## Experience
 
-During my research internship at Tencent AIPD (May 2025 – December 2026), I co-developed [EditVerse3D](https://editverse3d.github.io/) with collaborators at NTU.
+<div class="table-responsive">
+  <table class="table table-sm table-borderless" aria-labelledby="experience">
+    <tr>
+      <th scope="row"><time datetime="2025-05">May&nbsp;2025</time> – <time datetime="2026-12">Dec&nbsp;2026</time></th>
+      <td><strong>Tencent AIPD</strong>, Research Intern</td>
+    </tr>
+  </table>
+</div>
