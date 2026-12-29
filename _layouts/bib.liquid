@@ -92,7 +92,6 @@
       {% if entry.award %}
         <button type="button" class="award btn btn-sm z-depth-0" data-publication-panel aria-controls="{{ entry.key }}-award" aria-expanded="false">{{ entry.award_name | default: 'Awarded' }}</button>
       {% endif %}
-      {% if entry.doi %}<a href="https://doi.org/{{ entry.doi }}" class="btn btn-sm z-depth-0">DOI</a>{% endif %}
       {% if entry.html %}<a href="{{ entry.html }}" class="btn btn-sm z-depth-0">Project Page</a>{% endif %}
       {% if entry.arxiv %}<a href="https://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0">arXiv</a>{% endif %}
       {% if entry.code %}<a href="{{ entry.code }}" class="btn btn-sm z-depth-0">Code</a>{% endif %}
