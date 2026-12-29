@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: PhD Student at <a href='https://www.ntu.edu.sg/'>NTU Singapore</a>. Research Intern at Tencent AIPD.
+subtitle: PhD Student at <a href='https://www.ntu.edu.sg/'>NTU Singapore</a>.
 
 profile:
   image: prof_pic.jpg
@@ -19,10 +19,14 @@ announcements:
   enabled: true
 ---
 
-I am a PhD student at the [College of Computing and Data Science](https://www.ntu.edu.sg/computing), Nanyang Technological University (NTU, Singapore), supervised by [Prof. Lin Guosheng](https://guosheng.github.io/). I am currently also a Research Intern at Tencent AIPD.
+I am a PhD student in the [College of Computing and Data Science](https://www.ntu.edu.sg/computing) at Nanyang Technological University (NTU), Singapore, advised by [Prof. Lin Guosheng](https://guosheng.github.io/).
+
+**I’m currently looking for a research internship.**
+
+During my research internship at Tencent AIPD (May 2025 – December 2026), I co-developed [EditVerse3D](https://editverse3d.github.io/) with collaborators at NTU.
 
 I received my bachelor's degree in Computer Science and Technology from [Zhejiang University](https://www.zju.edu.cn/) in 2022, where I worked closely with [Prof. Song Mingli](https://scholar.google.com/citations?user=7oLbhAwAAAAJ) and [Prof. Shen Chengchao](https://chengchaoshen.github.io/).
 
 ## Research Interests
 
-My research focuses on 3D editing and reconstruction, with a broader interest in generative approaches for 3D content.
+I work on 3D editing and reconstruction. I’m especially interested in how generative models can change one part of a 3D object or scene while preserving the rest.
